@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Leanne Graham",
+      "username": "Bret",
+      "email": "H4s3b@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Leanne Graham",
+      "username": "Bret",
+      "email": "H4s3b@example.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "2",
+      "name": "pencil",
+      "price": "1000"
+    },
+    {
+      "id": "dee1",
+      "name": "mouse",
+      "price": "200"
+    },
+    {
+      "id": "ff96",
+      "name": "phone",
+      "price": "1000"
+    },
+    {
+      "id": "da47",
+      "name": "krnkjgnkf",
+      "price": "566"
+    }
+  ]
+}
